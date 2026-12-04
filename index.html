@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melody - Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="player-container">
+
+        <header class="header">
+            <h2>🎵 Melody</h2>
+            <span class="subtitle">Your Music Space</span>
+        </header>
+
+        <main class="player">
+
+            <div class="album-container">
+                <img id="cover" src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=600"
+                     alt="Album Cover">
+            </div>
+
+            <div class="song-info">
+                <h2 id="song-title">Dreams</h2>
+                <p id="artist">Unknown Artist</p>
+            </div>
+
+            <div class="progress-container">
+                <input type="range" id="progress" value="0" min="0" max="100">
+                <div class="time">
+                    <span id="current-time">0:00</span>
+                    <span id="duration">0:00</span>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="prev" title="Previous song">⏮</button>
+                <button id="play" class="play-btn" title="Play">▶</button>
+                <button id="next" title="Next song">⏭</button>
+            </div>
+
+            <div class="volume-container">
+                <span>🔊</span>
+                <input type="range" id="volume"
+                       min="0" max="1" step="0.01" value="0.7">
+                <button id="mute" title="Mute">Mute</button>
+            </div>
+
+            <div class="autoplay">
+                <label>
+                    <input type="checkbox" id="autoplay" checked>
+                    Autoplay next song
+                </label>
+            </div>
+
+            <audio id="audio"></audio>
+
+        </main>
+
+        <section class="playlist-section">
+            <h3>My Playlist</h3>
+            <div id="playlist" class="playlist"></div>
+        </section>
+
+        <footer>
+            <p>Made with ❤️ for music lovers</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
